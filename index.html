@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Démarche de Projet STI2D – Introduction, Méthode et Exemples – M. BLORFAN 2026</title>
+
+<style>
+body{
+  font-family:"Segoe UI", Arial, sans-serif;
+  margin:0;
+  background:#f4f6f9;
+  color:#222;
+  line-height:1.7;
+}
+header{
+  background:#0b5ed7;
+  color:#fff;
+  padding:30px;
+  text-align:center;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+header h1{margin:0;font-size:34px}
+header h2{margin:6px 0 0;font-size:18px}
+nav{margin-top:15px}
+nav button{
+  margin:5px;
+  padding:10px 18px;
+  border:none;
+  border-radius:5px;
+  background:#fff;
+  color:#0b5ed7;
+  font-weight:600;
+  cursor:pointer;
+}
+nav button:hover{background:#e6e6e6}
+
+section{
+  max-width:1100px;
+  margin:auto;
+  padding:40px 20px;
+}
+.slide{
+  background:#fff;
+  border-radius:8px;
+  padding:25px;
+  margin-bottom:30px;
+  border:1px solid #ddd;
+}
+.slide h3{color:#0b5ed7}
+
+.method{background:#eef4ff;border-left:6px solid #0b5ed7}
+.bac{background:#fff8e1;border-left:6px solid #f1c40f}
+
+button.action{
+  background:#0b5ed7;
+  color:#fff;
+  border:none;
+  padding:8px 16px;
+  border-radius:5px;
+  cursor:pointer;
+  font-weight:600;
+  margin:6px 0;
+}
+button.action:hover{background:#084298}
+
+.diagram{
+  display:none;
+  margin:15px 0;
+  text-align:center;
+}
+.diagram img{
+  max-width:95%;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+p[id^="rep_"]{
+  display:none;
+  background:#f1f7ff;
+  padding:10px;
+  border-left:4px solid #0b5ed7;
+  border-radius:4px;
+}
+
+footer{
+  background:#222;
+  color:#ccc;
+  text-align:center;
+  padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>M. BLORFAN – STI2D</h1>
+<h2>Démarche de Projet – Introduction, Méthode et Exemples (2026)</h2>
+<nav>
+<button onclick="goTo('intro')">Introduction</button>
+<button onclick="goTo('fiche')">Fiche méthode</button>
+<button onclick="goTo('eclairage')">Éclairage</button>
+<button onclick="goTo('abribus')">Abribus</button>
+<button onclick="goTo('serre')">Serre</button>
+<button onclick="goTo('ecodush')">EcoDush</button>
+</nav>
+</header>
+
+<!-- ================= INTRODUCTION ================= -->
+<section id="intro">
+<div class="slide method">
+<h3>1. Introduction – Démarche de projet STI2D</h3>
+<p>
+La démarche de projet est une méthode d’ingénierie utilisée en STI2D pour analyser un besoin réel,
+concevoir une solution technique pertinente et vérifier qu’elle répond aux attentes exprimées.
+</p>
+<ul>
+<li><strong>Pourquoi ?</strong> → Diagramme de mission</li>
+<li><strong>Avec quoi / avec qui ?</strong> → Diagramme de contexte</li>
+<li><strong>Que fait le système ?</strong> → Diagramme de cas d’utilisation</li>
+<li><strong>Sous quelles contraintes ?</strong> → Diagramme des exigences</li>
+</ul>
+<p><strong>Objectif Bac STI2D :</strong> savoir expliquer la démarche et exploiter les diagrammes.</p>
+</div>
+</section>
+
+<!-- ================= FICHE METHODE ================= -->
+<section id="fiche">
+<div class="slide bac">
+<h3>2. Fiche méthode – Construction des diagrammes</h3>
+
+<h4>Diagramme de mission</h4>
+<ul>
+<li>Exprime la raison d’être du système</li>
+<li>Phrase simple : « Permettre de… »</li>
+<li>Aucune solution technique</li>
+</ul>
+
+<h4>Diagramme de contexte</h4>
+<ul>
+<li>Système au centre</li>
+<li>Acteurs et éléments extérieurs</li>
+<li>Interactions utiles uniquement</li>
+</ul>
+
+<h4>Diagramme de cas d’utilisation</h4>
+<ul>
+<li>Acteurs identifiés</li>
+<li>Actions formulées avec des verbes</li>
+<li>Nombre limité (3 à 6)</li>
+</ul>
+
+<h4>Diagramme des exigences</h4>
+<ul>
+<li>Exigences fonctionnelles</li>
+<li>Exigences de performance (chiffrées)</li>
+<li>Contraintes (sécurité, coût, environnement)</li>
+</ul>
+</div>
+</section>
+
+<!-- ================= EXEMPLES ================= -->
+<section id="eclairage">
+<div class="slide method"><h3>Exemple 1 – Éclairage automatique</h3></div>
+
+<button class="action" onclick="toggle('el_mission')">Diagramme de mission</button>
+<div class="diagram" id="el_mission">
+<img src="images/diagramme de mission pour l'exemple Système  Éclairage automatique.png">
+</div>
+
+<button class="action" onclick="toggle('el_contexte')">Diagramme de contexte</button>
+<div class="diagram" id="el_contexte">
+<img src="images/diagramme de conexte pour l'exemple Système  Éclairage automatique.png">
+</div>
+
+<button class="action" onclick="toggle('el_cas')">Diagramme de cas d’utilisation</button>
+<div class="diagram" id="el_cas">
+<img src="images/diagramme de cas d'utilisation pour l'exemple Système  Éclairage automatique.png">
+</div>
+
+<button class="action" onclick="toggle('el_exig')">Diagramme des exigences</button>
+<div class="diagram" id="el_exig">
+<img src="images/diagramme de exigences pour l'exemple Système  Éclairage automatique.png">
+</div>
+</section>
+
+<section id="abribus">
+<div class="slide method"><h3>Exemple 2 – Abribus intelligent</h3></div>
+
+<button class="action" onclick="toggle('ab_mission')">Diagramme de mission</button>
+<div class="diagram" id="ab_mission">
+<img src="images/Diagramme de mission abribus.png">
+</div>
+
+<button class="action" onclick="toggle('ab_contexte')">Diagramme de contexte</button>
+<div class="diagram" id="ab_contexte">
+<img src="images/Diagramme de contexte du système abribus.png">
+</div>
+
+<button class="action" onclick="toggle('ab_cas')">Diagramme de cas d’utilisation</button>
+<div class="diagram" id="ab_cas">
+<img src="images/Diagramme de cas d'utilisation abribus.png">
+</div>
+
+<button class="action" onclick="toggle('ab_exig')">Diagramme des exigences</button>
+<div class="diagram" id="ab_exig">
+<img src="images/Diagramme des exigences abribus.png">
+</div>
+</section>
+
+<section id="serre">
+<div class="slide method"><h3>Exemple 3 – Serre bioclimatique</h3></div>
+
+<button class="action" onclick="toggle('se_mission')">Diagramme de mission</button>
+<div class="diagram" id="se_mission">
+<img src="images/Diagramme de mission pour serre bioclimatique.png">
+</div>
+
+<button class="action" onclick="toggle('se_contexte')">Diagramme de contexte</button>
+<div class="diagram" id="se_contexte">
+<img src="images/Diagramme des contexte de la serre bioclimatique.png">
+</div>
+
+<button class="action" onclick="toggle('se_cas')">Diagramme de cas d’utilisation</button>
+<div class="diagram" id="se_cas">
+<img src="images/Diagramme de cas d'utilisation serre bioclimatique.png">
+</div>
+
+<button class="action" onclick="toggle('se_exig')">Diagramme des exigences</button>
+<div class="diagram" id="se_exig">
+<img src="images/Diagramme des exigences de la serre.png">
+</div>
+</section>
+
+<section id="ecodush">
+<div class="slide method"><h3>Exemple 4 – EcoDush</h3></div>
+
+<button class="action" onclick="toggle('eco_mission')">Diagramme de mission</button>
+<div class="diagram" id="eco_mission">
+<img src="images/Diagramme de mission d'EcoDush.png">
+</div>
+
+<button class="action" onclick="toggle('eco_contexte')">Diagramme de contexte</button>
+<div class="diagram" id="eco_contexte">
+<img src="images/Diagramme de contexte d'EcoDush.png">
+</div>
+
+<button class="action" onclick="toggle('eco_cas')">Diagramme de cas d’utilisation</button>
+<div class="diagram" id="eco_cas">
+<img src="images/Diagramme de cas d'utilisation EcoDush.png">
+</div>
+
+<button class="action" onclick="toggle('eco_exig')">Diagramme des exigences</button>
+<div class="diagram" id="eco_exig">
+<img src="images/Diagramme des exigences EcoDush.png">
+</div>
+</section>
+
+<footer>
+© 2026 – Démarche de Projet STI2D – M. BLORFAN
+</footer>
+
+<script>
+function toggle(id){
+  const el = document.getElementById(id);
+  el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+}
+function goTo(id){
+  document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
